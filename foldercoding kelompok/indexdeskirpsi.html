@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nooise – Freudian by Daniel Caesar</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styleitem.css"/>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>@makenooise_&nbsp;&nbsp;+62 333 888 777</span>
+  <span>www.nooisealbummusic.com.id</span>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">n<span>∞</span>ise</a>
+  <button class="cart-icon" id="cartBtn">
+    <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+  </button>
+  <div class="search-wrap">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" placeholder="Search.."/>
+  </div>
+  <div class="nav-actions" style="display:flex;">
+    <button class="btn-ghost" id="btnLogout">Logout</button>
+  </div>
+</nav>
+
+<!-- MAIN -->
+<main>
+  <div class="product-card">
+
+    <!-- ALBUM COVER -->
+    <div class="cover-wrap">
+      <img id="productImage"
+        src="../all foto/freudian.jpg"
+        alt="Freudian – Daniel Caesar"
+        onerror="this.style.background='#b8845a';this.alt='';this.style.minHeight='300px'"
+      />
+      <span class="parental-badge">Parental Advisory</span>
+    </div>
+
+    <!-- INFO -->
+    <div class="info">
+      <h1 id="productTitle">Freudian</h1>
+      <p class="artist" id="productArtist">Daniel Caesar</p>
+      <p class="price" id="productPrice">Rp 690.000</p>
+
+      <ul class="tracklist">
+        <li>Get You (feat. Kali Uchis)</li>
+        <li>Best Part (feat. H.E.R.)</li>
+        <li>Hold Me Down</li>
+        <li>Neu Roses (Transgressor's Song)</li>
+        <li>Loose</li>
+        <li>We Find Love</li>
+        <li>Blessed</li>
+        <li>Take Me Away (feat. Syd)</li>
+        <li>Transform (feat. Charlotte Day Wilson)</li>
+        <li>Freudian</li>
+      </ul>
+
+      <p class="description">
+        <strong>Freudian</strong> adalah album debut dari penyanyi R&amp;B asal Kanada, Daniel Caesar.
+        Dirilis secara independen pada 25 Agustus 2017, album ini menyuguhkan
+        gabungan antara R&amp;B, soul, dan gospel dengan lirik yang mendalam tentang
+        cinta, pengampunan, dan spiritualitas.
+      </p>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+      <div class="qty-control">
+        <button class="qty-btn" id="minus">−</button>
+        <span class="qty-display" id="qty">1</span>
+        <button class="qty-btn" id="plus">+</button>
+      </div>
+      <button class="btn-primary" id="btnCart">Tambah Ke Keranjang</button>
+      <button class="btn-buy" id="btnBuy">Beli Langsung</button>
+    </div>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-footer">n∞ise</span>
+      <p>100% Authentic &amp; Guaranteed</p>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="#">FAQ</a>
+      <a href="#">Syarat &amp; Ketentuan</a>
+      <a href="#">Panduan Beli</a>
+      <a href="#">NoiseNews</a>
+    </div>
+    <div class="footer-col">
+      <h4>Keep in touch</h4>
+      <div class="social-icons">
+        <a href="#" title="Email">✉</a>
+        <a href="#" title="TikTok">♪</a>
+        <a href="#" title="Instagram">◎</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Download App</h4>
+      <div class="store-badges">
+        <a class="store-badge" href="#" id="btnAppStore">🍎 App Store</a>
+        <a class="store-badge" href="#" id="btnGooglePlay">▶ Google Play</a>
+      </div>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 Nooise Album Music · All rights reserved</p>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="scriptitem.js"></script>
+</body>
+</html>
